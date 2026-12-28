@@ -1,4 +1,4 @@
-mpv:71bd153a3817225997bb974d0a3ba46c33d1c83c:https://github.com/mpv-player/mpv.git
-ffmpeg:4bb39122545d627f11db62ff3fb503c1d27218aa:https://github.com/FFmpeg/FFmpeg.git
+mpv:ec8b33a694830f50e9eb77e98de522963db94eb4:https://github.com/mpv-player/mpv.git
+ffmpeg:af0e760de077e781286603f4da79b59923933ac2:https://github.com/FFmpeg/FFmpeg.git
 libass:09cf8a213e6e758f65948e6376bde7a1019a0451:https://github.com/libass/libass.git
 libplacebo:aaafef9d3f42daadb89511a04a83f6355443abae:https://github.com/haasn/libplacebo.git
